@@ -1,1028 +1,164 @@
-<!-- ============================== BANNER ============================== -->
-<a href="https://github.com/Saadia-Asghar">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=240&section=header&text=hey%2C%20i'm%20saadia%20%E2%9C%A6&fontSize=62&fontAlignY=38&desc=data%20%E2%80%A2%20ai%20%E2%80%A2%20product%20%E2%80%A2%20a%20little%20bit%20chaotic&descAlign=50&descAlignY=62&fontColor=ffffff&animation=fadeIn" alt="header banner" />
-</a>
-
-<!-- ============================== TYPING ============================== -->
-<p align="center">
-  <a href="https://github.com/Saadia-Asghar">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&multiline=false&width=720&lines=data+science+undergrad+%40+GIKI;currently+in+my+%22ship+the+thing%22+era+%F0%9F%9A%80;top+10+%E2%80%A2+MIT+hack-nation+global+AI+hackathon;2nd+place+%E2%80%A2+hack+git+hackathon+%F0%9F%A5%88;microsoft+imagine+cup+%E2%80%A2+ecobite+builder;logic+%2B+creativity+%3D+my+love+language+%E2%9C%A8" alt="Typing animation" />
-  </a>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-night.svg">
+  <img src="./assets/hero-day.svg" width="100%" alt="hi, i'm saadia. When I see a problem, I can't leave it alone. So I build the solution. A cup of chai runs across my hackathon results.">
+</picture>
 </p>
 
+I build apps, design them, edit the videos that get them seen, and research the AI behind them. I use AI to do all of it, at full speed. I'm Saadia Asghar, a product builder in Pakistan.
 
-<!-- ============================== MORE TYPING (added) ============================== -->
-<p align="center">
-  <a href="https://portfoliosaadia.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=900&color=F59E0B&center=true&vCenter=true&width=740&lines=hey+.+.+.+agents%2C+data%2C+research;callpilot+%C2%B7+top+10+%C2%B7+mit;skil_issue+%C2%B7+2nd+%C2%B7+hack+git;kg-rag+%C2%B7+the+research;najoomi+%C2%B7+memory+and+rag" alt="hey, more typing" />
-  </a>
+**Hiring for AI or product? I'm open to remote and on-site roles, in Pakistan or abroad.** Research and creative projects too.
+
+<p>
+<a href="https://www.linkedin.com/in/saadia-asghar"><img src="./assets/btn-linkedin.svg" height="48" alt="LinkedIn"></a>
+<a href="mailto:saadianigah@gmail.com"><img src="./assets/btn-email.svg" height="48" alt="Email me"></a>
+<a href="https://portfoliosaadia.vercel.app/"><img src="./assets/btn-portfolio.svg" height="48" alt="Portfolio"></a>
+<a href="https://www.instagram.com/saadiaasghar_"><img src="./assets/btn-instagram.svg" height="48" alt="Instagram"></a>
+<a href="#reels-i-edited"><img src="./assets/btn-reels.svg" height="48" alt="Reels I edited"></a>
 </p>
 
-<p align="center">
-  <a href="https://portfoliosaadia.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=700&color=DFF25A&background=140F22&center=true&vCenter=true&width=740&height=46&lines=%24+open+callpilot;%24+open+skil_issue;%24+open+kg-rag;%24+najoomi+%C2%B7+memory+and+rag" alt="hey, a terminal typing" />
-  </a>
-</p>
+<p><img src="./assets/wins.svg" width="100%" alt="1st at AWSome Build with Awaaz Order. 1st in product design at Vyrothon. Top 10 at MIT Hack-Nation with CallPilot. 2nd at Hack@GIKI with Skill Issue. 3rd at BASE Web3 with ChainTicket."></p>
 
-<!-- ============================== NOW WIDGET ============================== -->
-<p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%9F%A2-online-22C55E?style=flat-square&labelColor=000000" />
-  <img src="https://img.shields.io/badge/%F0%9F%93%8D-Pakistan-0EA5E9?style=flat-square&labelColor=000000" />
-  <img src="https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F%20building-skil__issue-A855F7?style=flat-square&labelColor=000000" />
-  <img src="https://img.shields.io/badge/%F0%9F%93%96%20reading-Designing%20ML%20Systems-EC4899?style=flat-square&labelColor=000000" />
-  <img src="https://img.shields.io/badge/%E2%98%95%20mood-chai%20%26%20chaos-F59E0B?style=flat-square&labelColor=000000" />
-</p>
+## Newest win: Awaaz Order
 
-<!-- ============================== METRICS STRIP ============================== -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Saadia-Asghar&label=profile%20visitors&color=A855F7&style=for-the-badge" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/Saadia-Asghar?label=followers&style=for-the-badge&color=EC4899&labelColor=1f1f2e" alt="followers" />
-  <img src="https://img.shields.io/github/stars/Saadia-Asghar?label=stars&style=for-the-badge&color=F59E0B&labelColor=1f1f2e" alt="stars" />
-</p>
+<a href="https://github.com/Saadia-Asghar/awaazorder"><img src="./assets/awaaz-order.svg" width="100%" alt="An Urdu voice note asking for two cartons of chai and five kilos of ghee turns into an order, which the shop owner approves."></a>
 
-<br />
+**1st place, AWSome Build Hackathon, December 2026.** Corner shops in Pakistan order stock by WhatsApp voice note, and someone at the wholesaler types each one out by hand. Awaaz Order listens to the Urdu or Punjabi, checks stock and prices, and leaves the owner one button to press. Built in two days on AWS.
 
-<!-- ============================== QUICK NAV ============================== -->
-<p align="center">
-  <a href="#-saadiajson-"><img src="https://img.shields.io/badge/01-about-A855F7?style=for-the-badge&labelColor=000000" /></a>
-  <a href="#-character-sheet-"><img src="https://img.shields.io/badge/02-stats-EC4899?style=for-the-badge&labelColor=000000" /></a>
-  <a href="#-ship-log-"><img src="https://img.shields.io/badge/03-ships-22C55E?style=for-the-badge&labelColor=000000" /></a>
-  <a href="#-wall-of-wins-"><img src="https://img.shields.io/badge/04-wins-F59E0B?style=for-the-badge&labelColor=000000" /></a>
-  <a href="#-my-tech-love-language-"><img src="https://img.shields.io/badge/05-stack-0EA5E9?style=for-the-badge&labelColor=000000" /></a>
-  <a href="#-projects-im-low-key-proud-of-"><img src="https://img.shields.io/badge/06-projects-C084FC?style=for-the-badge&labelColor=000000" /></a>
-  <a href="#-lets-actually-be-friends-"><img src="https://img.shields.io/badge/07-connect-FB7185?style=for-the-badge&labelColor=000000" /></a>
-  <a href="#-the-roles-im-actually-in-"><img src="https://img.shields.io/badge/08-roles-22C55E?style=for-the-badge&labelColor=000000" /></a>
-  <a href="#-hey-the-tech-side-"><img src="https://img.shields.io/badge/09-builds-F59E0B?style=for-the-badge&labelColor=000000" /></a>
-  <a href="#-hey-the-design-side-"><img src="https://img.shields.io/badge/10-design-EC4899?style=for-the-badge&labelColor=000000" /></a>
-</p>
+[Try the live demo](https://lqlx5dxw3omdqb7lgrrcoeza7q0jkoja.lambda-url.ap-southeast-2.on.aws/) &nbsp;|&nbsp; [See the code](https://github.com/Saadia-Asghar/awaazorder)
 
-<br />
+<details>
+<summary><b>How Awaaz Order works</b></summary>
 
-<!-- ============================== BOOT SEQUENCE ============================== -->
-<div align="center">
+1. A shopkeeper's voice note comes in, and Amazon Transcribe turns it into text.
+2. A model on Amazon Bedrock reads it against that wholesaler's own catalogue, so it can't invent a product.
+3. Local units become real quantities: a carton, a dozen, "dedh" (one and a half).
+4. The owner sees every line marked sure, check or not found. Nothing can be approved while a line is missing or out of stock.
+5. One tap approves it and the confirmation is ready for WhatsApp. When the owner corrects a nickname, the app remembers it for the next order.
 
-```ansi
-[38;5;141m$[0m saadia --whoami
-[38;5;240m──────────────────────────────────────────────[0m
-[38;5;141m[ ✓ ][0m booting saadia.os v3.2.1 [████████████] 100%
-[38;5;141m[ ✓ ][0m mounting personality.fs ...................... ok
-[38;5;141m[ ✓ ][0m loading hackathon_wins.json (4 entries) ....... ok
-[38;5;141m[ ✓ ][0m injecting chai into bloodstream ............... critical
-[38;5;141m[ ✓ ][0m daemon ship_the_thing.service ................. running
+It also drafts reorder and unpaid balance reminders. The owner approves each one before it goes out.
 
-[38;5;213m> hi, i'm saadia ✦ data science undergrad @ giki[0m
-[38;5;213m> currently shipping: callpilot · ecobite · skil_issue[0m
-[38;5;213m> status: vibing in vs code @ 2:47 a.m. (peak performance)[0m
-```
-
-</div>
-
-
-<!-- extra boot lines, same terminal, nothing above was touched -->
-<div align="center">
-
-```ansi
-[38;5;141m$[0m saadia --tech
-[38;5;213m> callpilot · skil_issue · ecobite · chainticket · moodmaze[0m
-[38;5;213m> research · kg-rag · biomedical retrieval[0m
-[38;5;213m> najoomi · jul–sep 2026 · memory, rag, quicktalk pinecone[0m
-```
-
-</div>
-
-<!-- ============================== HERO CONNECT CTA ============================== -->
-<div align="center">
-
-```diff
-+ ✨ psst — i'm saadia.  let's be internet friends ✨
-- (yes, you, person reading my github at 2am)
-+ slide into my dms — linkedin for collabs, instagram for the vibes 💌
-```
-
-</div>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/saadia-asghar" target="_blank">
-    <img src="https://img.shields.io/badge/%F0%9F%92%BC%20connect%20on-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000" height="42" alt="linkedin" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/saadiaasghar_" target="_blank">
-    <img src="https://img.shields.io/badge/%F0%9F%93%B7%20follow-%40saadiaasghar_-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=000000" height="42" alt="instagram" />
-  </a>
-</p>
-
-
-<p align="center">
-  <a href="https://portfoliosaadia.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/%E2%9C%A6%20the%20moving-PORTFOLIO-A855F7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000" height="42" alt="portfolio" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>📩 dm's are <b>always open</b> — hackathons, coffee chats, study buddies, cool ideas, fanmail (kidding) (...unless?)</sub>
-</p>
-
-<!-- thin gradient divider -->
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt=""/></p>
-
-<br />
-
-<!-- ============================== SAADIA.JSON ============================== -->
-<h2 align="center">✦ saadia.json ✦</h2>
-
-<p align="center">
-  <sub>my runtime profile, lovingly formatted 🧃</sub>
-</p>
-
-<br />
-
-<table align="center">
-  <tr>
-    <td valign="top">
-
-```jsonc
-{
-  "name":         "Saadia Asghar",
-  "type":         "human.v3.2.1",
-  "version":      "junior.dev.2026",
-  "status":       "ONLINE 🟢",
-  "location":     "Pakistan 🇵🇰",
-  "role":         "data science undergrad @ GIKI",
-
-  "now_playing": {
-    "code":      "Skill_issue · Next.js 15",
-    "song":      "tbd — check spotify ↓",
-    "thought":   "what if we used vector embeddings for..."
-  },
-
-  "active_quests": ["CallPilot 🤖", "EcoBite 🌱", "skil_issue 🕹️"],
-  "side_quests":   ["Azure ☁️", "GenAI Agents 🧠", "advanced Python 🐍"],
-
-  "vibes":         ["AI", "data", "social impact", "creative coding"],
-  "ask_me_about":  ["data science", "SQL", "product design", "hackathons"],
-
-  "fun_fact":      "i name my plants after my favorite algorithms",
-  "philosophy":    "ship messy. iterate kindly. celebrate loudly.",
-  "email":         "saadianigah@gmail.com",
-  "open_to":       "collabs on AI + impact-driven projects"
-}
-```
-
-</td>
-  </tr>
-</table>
-
-<br />
-
-<!-- thin gradient divider -->
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt=""/></p>
-
-<!-- ============================== CHARACTER SHEET ============================== -->
-<h2 align="center">✦ character sheet ✦</h2>
-
-<p align="center">
-  <sub>level 3 data science undergrad · class: <b>builder/strategist</b> · alignment: <b>chaotic helpful</b></sub>
-</p>
-
-<br />
-
-<table align="center">
-  <tr>
-    <td>
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│  STR  ·  full-stack development            ████████░░  82%  │
-│  INT  ·  data science & ml                 █████████░  90%  │
-│  DEX  ·  product design / figma            ████████░░  78%  │
-│  WIS  ·  hackathon strategy                █████████░  88%  │
-│  CHA  ·  pitching ideas to humans          ████████░░  85%  │
-│  LCK  ·  finding bugs at the worst time    ██████████  99%  │
-└─────────────────────────────────────────────────────────────┘
-   ⚡ special move:  "i'll just stay up one more hour"
-   🎒 inventory:     vscode · figma · chai · spotify premium · vibes
-   🛡️ resistances:   imposter syndrome (advanced), rejection (mid)
-   💎 weakness:      seeing a good dataset & wanting to play with it
-```
-
-</td>
-  </tr>
-</table>
-
-<br />
-
-<details align="center">
-<summary><b>📈 fun stats (no actual science was done here)</b></summary>
-
-<br />
-
-```
-commits made between midnight and 4 a.m. ............ ████████░░  78%
-coffee : code ratio ................................. 1 ☕ : 1.2 PR
-"it works on my machine" instances .................. 6 (last week)
-plants killed despite naming them after algorithms ... 2 (RIP DFS, ε-greedy)
-times git reset --hard saved me ..................... 14
-times git reset --hard ruined me .................... 1 (we don't talk about it)
-hackathons survived this year ....................... 5
-sleep schedule ...................................... 404 not found
-```
+**Built with** AWS Lambda, Bedrock, Transcribe, DynamoDB, S3 and Node.js.
 
 </details>
 
-<br />
-
-<!-- mood badges -->
-<p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%9A%80%20shipping-CallPilot%20%2B%20EcoBite%20%2B%20skil__issue-A855F7?style=for-the-badge&labelColor=1f1f2e" />
-  <img src="https://img.shields.io/badge/%F0%9F%93%9A%20learning-Azure%20%26%20GenAI%20Agents-EC4899?style=for-the-badge&labelColor=1f1f2e" />
-  <img src="https://img.shields.io/badge/%E2%98%95%20fueled%20by-chai%20%2B%20deadlines-F59E0B?style=for-the-badge&labelColor=1f1f2e" />
-</p>
-
-<br />
-
-<!-- thin gradient divider -->
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt=""/></p>
-
-
-<!-- ============================== TECH + RESEARCH (added) ============================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=240&section=header&text=hey%2C%20open%20a%20build&fontSize=46&fontAlignY=30&desc=agents%20%C2%B7%20data%20%C2%B7%20research&descAlignY=46&animation=fadeIn&fontColor=ffffff" alt="hey, open a build" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./hey-orbit.svg" alt="orbit of CallPilot, skil_issue, KG-RAG, and QuickTalk" width="100%" />
-</p>
-
-<h2 align="center" id="-hey-the-tech-side-">✦ hey, the tech side ✦</h2>
-
-<p align="center">
-  <sub>live demos and the repos 🤖</sub>
-</p>
-
-<div align="center">
-
-```ansi
-[38;5;141m$[0m ls ~/builds
-[38;5;213m> skil_issue    callpilot    ecobite       chainticket[0m
-[38;5;213m> giki-connect  moodmaze     quicktalk     darzi-khata[0m
-[38;5;213m> donorbridge   effortscope  water         hunar-naqsha[0m
-```
-
-</div>
-
-<p align="center">
-  <a href="https://skill-issue-s1oh.vercel.app/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fskill-issue-s1oh.vercel.app&label=skil_issue&style=for-the-badge&up_message=live&down_message=down&up_color=22C55E&down_color=000000&logo=vercel&logoColor=white&labelColor=000000" alt="skil_issue status" /></a>
-  <a href="https://callpilot-control.vercel.app"><img src="https://img.shields.io/website?url=https%3A%2F%2Fcallpilot-control.vercel.app&label=CallPilot&style=for-the-badge&up_message=live&down_message=down&up_color=A855F7&down_color=000000&logo=vercel&logoColor=white&labelColor=000000" alt="CallPilot status" /></a>
-  <a href="https://ecobite-iota.vercel.app"><img src="https://img.shields.io/website?url=https%3A%2F%2Fecobite-iota.vercel.app&label=EcoBite&style=for-the-badge&up_message=live&down_message=down&up_color=F59E0B&down_color=000000&logo=vercel&logoColor=white&labelColor=000000" alt="EcoBite status" /></a>
-  <a href="https://chain-ticket.vercel.app"><img src="https://img.shields.io/website?url=https%3A%2F%2Fchain-ticket.vercel.app&label=ChainTicket&style=for-the-badge&up_message=live&down_message=down&up_color=EC4899&down_color=000000&logo=vercel&logoColor=white&labelColor=000000" alt="ChainTicket status" /></a>
-  <a href="https://moodmaze.vercel.app"><img src="https://img.shields.io/website?url=https%3A%2F%2Fmoodmaze.vercel.app&label=MoodMaze&style=for-the-badge&up_message=live&down_message=down&up_color=0EA5E9&down_color=000000&logo=vercel&logoColor=white&labelColor=000000" alt="MoodMaze status" /></a>
-  <a href="https://portfoliosaadia.vercel.app/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fportfoliosaadia.vercel.app&label=portfolio&style=for-the-badge&up_message=live&down_message=down&up_color=C084FC&down_color=000000&logo=vercel&logoColor=white&labelColor=000000" alt="portfolio status" /></a>
-</p>
-
-<br />
-
-<table align="center">
-  <tr>
-    <td>
-
-| build | what it does | open |
-| --- | --- | --- |
-| skil_issue | 2nd · Hack Git. teaching style that sticks, then quizzes and 1v1 blitz | [live](https://skill-issue-s1oh.vercel.app/) · [code](https://github.com/Saadia-Asghar/Skill_issue) |
-| CallPilot | Top 10 · MIT Hack-Nation. calls, memory, scheduling | [live](https://callpilot-control.vercel.app) · [code](https://github.com/Saadia-Asghar/callpilot-control) |
-| EcoBite | Imagine Cup, surplus food, Azure | [live](https://ecobite-iota.vercel.app) · [code](https://github.com/Saadia-Asghar/Ecobite_) |
-| ChainTicket | 3rd · BASE Web3. tickets checked on-chain, not by screenshot | [live](https://chain-ticket.vercel.app) · [code](https://github.com/Saadia-Asghar/Chain_ticket) |
-| GIKI-Connect | who actually meets whom on campus. chi-square, k-means, a silo index | [live](https://saadia-asghar.github.io/Giki-Connect/) · [code](https://github.com/Saadia-Asghar/Giki-Connect) |
-| MoodMaze | a mood in, three films out. TMDB plus a max-heap | [live](https://moodmaze.vercel.app) · [code](https://github.com/Saadia-Asghar/Mood_Maze) |
-| QuickTalk | Najoomi. Flask and Pinecone. a three-bullet handoff for the next agent | [code](https://github.com/Saadia-Asghar/quicktalk-pinecone-memory) |
-| Darzi Khata | offline ledger for a tailor. Urdu and English | [code](https://github.com/Saadia-Asghar/darzi-khata) |
-| DonorBridge | donor questions answered from Postgres, every turn logged | [code](https://github.com/Saadia-Asghar/DonorBridge) |
-| EffortScope | local tracker for who is carrying the group project | [code](https://github.com/Saadia-Asghar/Effort_Scope) |
-| water potability | Naive Bayes on 800 samples. when to change the filter | [code](https://github.com/Saadia-Asghar/water-probability-project) |
-| Hunar Naqsha | Google AI Seekho. people who need a craft, makers already booked | [code](https://github.com/Saadia-Asghar/Hunar-Naqsha) |
-
-</td>
-  </tr>
-</table>
-
-<br />
-
-<!-- ============================== DESIGN SIDE (added) ============================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=220&section=header&text=hey%2C%20the%20second%20side&fontSize=42&fontAlignY=30&desc=Canva%20imagination%20%E2%86%92%20the%20colors%20in%20the%20file&descAlignY=48&animation=fadeIn&fontColor=ffffff" alt="hey, the second side" width="100%" />
-</p>
-
-<h2 align="center" id="-hey-the-design-side-">✦ hey, the design side ✦</h2>
-
-<p align="center">
-  <sub>the one other side. Canva is where the imagination becomes the color, then the file keeps it.</sub>
-</p>
-
-<p align="center">
-  <a href="https://canva.link/nllc230n1faj0h6"><img src="https://img.shields.io/badge/ACM-navy%20%23102050-102050?style=for-the-badge&labelColor=000000" alt="ACM navy" /></a>
-  <a href="https://canva.link/2gr7145jlbx0ttr"><img src="https://img.shields.io/badge/PreMed-coral%20%23f06070-f06070?style=for-the-badge&labelColor=000000" alt="PreMed coral" /></a>
-  <a href="https://canva.link/nfvzr08alsqq9r9"><img src="https://img.shields.io/badge/MLSA-ink%20%23505050-505050?style=for-the-badge&labelColor=000000" alt="MLSA ink" /></a>
-  <a href="https://canva.link/e92p1vc5liwinkp"><img src="https://img.shields.io/badge/ACM%20poster-open%20in%20Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white&labelColor=000000" alt="ACM poster in Canva" /></a>
-</p>
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://www.figma.com/design/E9IKt31asTEeVyKS595YX3/Vyro?node-id=4-17&t=jjLeblvLTYZQ2yTd-1">
-        <img src="https://portfoliosaadia.vercel.app/design/vyrothon.png" width="180" alt="Vyrothon product design" />
-      </a>
-      <br/><sub><b>Vyrothon</b><br/>1st product design</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://www.figma.com/design/yw4reHaM5S3p0WADMxoo2X/Call-Pilot?node-id=11-2&t=9ir8e8FNP0r0qLEj-1">
-        <img src="https://portfoliosaadia.vercel.app/design/callpilot.png" width="180" alt="CallPilot interface" />
-      </a>
-      <br/><sub><b>CallPilot</b><br/>product screen</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://canva.link/e92p1vc5liwinkp">
-        <img src="https://portfoliosaadia.vercel.app/design/acm-wic.png" width="180" alt="ACM GIKI poster" />
-      </a>
-      <br/><sub><b>ACM GIKI</b><br/>poster</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://canva.link/2gr7145jlbx0ttr">
-        <img src="https://portfoliosaadia.vercel.app/design/premed-edu-1.png" width="180" alt="PreMed.PK education deck" />
-      </a>
-      <br/><sub><b>PreMed.PK</b><br/>education deck</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://www.figma.com/design/ZZ259rh7azNEfkHnmRLywl/ChainTicket?node-id=0-1&t=EadmwPrVzE99VRTb-1">
-        <img src="https://portfoliosaadia.vercel.app/design/chainticket.png" width="180" alt="ChainTicket interface" />
-      </a>
-      <br/><sub><b>ChainTicket</b><br/>product screen</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://www.figma.com/design/HlnuZL5J1Wk8q6xaAseJ8F/Mood-Maze?t=b3mlhQ4jSQqs94QJ-1">
-        <img src="https://portfoliosaadia.vercel.app/design/moodmaze.png" width="180" alt="MoodMaze interface" />
-      </a>
-      <br/><sub><b>MoodMaze</b><br/>product screen</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://canva.link/nfvzr08alsqq9r9">
-        <img src="https://portfoliosaadia.vercel.app/design/mlsa-panaflex.png" width="180" alt="MLSA signage" />
-      </a>
-      <br/><sub><b>MLSA</b><br/>signage</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://portfoliosaadia.vercel.app/#design">
-        <img src="https://portfoliosaadia.vercel.app/design/acm-induction.png" width="180" alt="ACM induction design" />
-      </a>
-      <br/><sub><b>the rest of the desk</b><br/>four collections</sub>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://portfoliosaadia.vercel.app/#design">
-    <img src="https://img.shields.io/badge/design%20samples-open%20the%20desk-F59E0B?style=for-the-badge&logo=figma&logoColor=white&labelColor=000000" alt="open the design desk" />
-  </a>
-</p>
-
-<br />
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=hey%2C%20the%20research&fontSize=42&fontAlignY=30&desc=KG-RAG%20%C2%B7%20biomedical%20retrieval&descAlignY=48&animation=fadeIn&fontColor=ffffff" alt="hey, the research" width="100%" />
-</p>
-
-<h2 align="center">✦ hey, the research side ✦</h2>
-
-<p align="center">
-  <sub>KG-RAG and RMF-RAG on biomedical retrieval 🎓</sub>
-</p>
-
-<div align="center">
-
-```ansi
-[38;5;141m$[0m saadia --research
-[38;5;213m> repo: kg-rag-rmf-rag-research[0m
-[38;5;213m> pilot: KG-RAG vs RMF-RAG on biomedical retrieval[0m
-[38;5;213m> question: where retrieval stops a multi-hop answer from inventing the bridge[0m
-[38;5;213m> collab: research and projects are open[0m
-[38;5;213m> hey, let's collaborate[0m
-```
-
-</div>
-
-<p align="center">
-  <a href="https://github.com/Saadia-Asghar/kg-rag-rmf-rag-research">
-    <img src="https://img.shields.io/badge/research-kg--rag--rmf--rag-A855F7?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="KG-RAG research repo" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Saadia-Asghar/quicktalk-pinecone-memory">
-    <img src="https://img.shields.io/badge/najoomi-quicktalk%20memory-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="QuickTalk memory repo" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>Najoomi · July–September 2026 · retrieval, memory layers, and that QuickTalk service</sub>
-</p>
-
-<p align="center">
-  <sub>open for research collaborations and projects</sub>
-</p>
-
-<p align="center">
-  <a href="mailto:saadianigah@gmail.com">
-    <img src="https://img.shields.io/badge/let's%20collaborate-email%20saadia-EC4899?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="let's collaborate" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Saadia-Asghar/kg-rag-rmf-rag-research">
-    <img src="https://img.shields.io/badge/research-open%20for%20collabs-A855F7?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="research collaborations" />
-  </a>
-  &nbsp;
-  <a href="https://portfoliosaadia.vercel.app/#work">
-    <img src="https://img.shields.io/badge/projects-let's%20build-22C55E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000" alt="projects" />
-  </a>
-</p>
-
-<br />
-
-<!-- ============================== ROLES (added) ============================== -->
-<h2 align="center" id="-the-roles-im-actually-in-">✦ the roles i'm actually in ✦</h2>
-
-<p align="center">
-  <sub>the group chat, but make it a table 🧃</sub>
-</p>
-
-<br />
-
-<table align="center">
-  <tr>
-    <td>
-
-| quest | class | status |
-| --- | --- | --- |
-| UROG | Director of Marketing | active · May 2026 · the post sits on the executive council · Officer Education before that |
-| Canva | Ambassador + community lead | active |
-| Replit | Campus Ambassador · HackSummer Islamabad | active |
-| atomcamp | Campus Ambassador | active |
-| GDGoC GIKI | Core team | ended |
-| Hult Prize, GIKI | Sponsorship Lead | active · Oct 2026 |
-| Microsoft Club | Head of Marketing | active |
-| Discuss | Founder | active |
-| HeyOz | Ambassador | active |
-| Comebck Pakistan | AI Fellow | ended · ranked #1 · Sweet Tooth |
-| AWS Outreach, GIKI | Outreach Lead | ended · Aug–Oct 2026 |
-| Najoomi | AI Intern | ended · Jul–Sep 2026 |
-| PreMed.PK | Design associate | ended · May 2025–Jan 2026 |
-
-</td>
-  </tr>
-</table>
-
-<br />
-
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt=""/></p>
-
-<!-- ============================== SHIP LOG ============================== -->
-<h2 align="center">✦ ship log ✦</h2>
-
-<p align="center">
-  <sub>receipts, but make it chronological 🚢</sub>
-</p>
-
-<br />
-
-<table align="center">
-  <tr>
-    <td>
-
-```
-2026  ┃
-      ┃  🕹️  skil_issue            →  2nd place · Hack Git Hackathon
-      ┃  🤖  CallPilot             →  Top 10 globally · MIT Hack-Nation
-      ┃
-2025  ┃
-      ┃  🌱  EcoBite               →  Microsoft Imagine Cup project
-      ┃  🎟️  ChaInTicket+         →  3rd place · Nationwide Hackathon
-      ┃  📊  EffortScope            →  shipped (in active use)
-      ┃
-2024  ┃
-      ┃  🎬  MoodMaze               →  rule-based recsys, TMDB integration
-      ┃  🎓  joined GIKI            →  data science · year one unlocked
-      ┃
-      ●  next  ┐
-               │  hint: it involves agents 👀
-               ┘
-```
-
-</td>
-  </tr>
-</table>
-
-<br />
-
-
-<p align="center">
-  <sub>research and the other builds, linked 🔗</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Saadia-Asghar/kg-rag-rmf-rag-research"><img src="https://img.shields.io/badge/KG--RAG-research-A855F7?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" /></a>
-  <a href="https://github.com/Saadia-Asghar/quicktalk-pinecone-memory"><img src="https://img.shields.io/badge/QuickTalk-pinecone-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" /></a>
-  <a href="https://github.com/Saadia-Asghar/Giki-Connect"><img src="https://img.shields.io/badge/GIKI--Connect-silo%20index-0EA5E9?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" /></a>
-  <a href="https://github.com/Saadia-Asghar/darzi-khata"><img src="https://img.shields.io/badge/Darzi%20Khata-ledger-F59E0B?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" /></a>
-  <a href="https://github.com/Saadia-Asghar/DonorBridge"><img src="https://img.shields.io/badge/DonorBridge-postgres-EC4899?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" /></a>
-  <a href="https://github.com/Saadia-Asghar/Effort_Scope"><img src="https://img.shields.io/badge/EffortScope-local-C084FC?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" /></a>
-  <a href="https://github.com/Saadia-Asghar/water-probability-project"><img src="https://img.shields.io/badge/water-potability-0EA5E9?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" /></a>
-  <a href="https://github.com/Saadia-Asghar/Hunar-Naqsha"><img src="https://img.shields.io/badge/Hunar%20Naqsha-seekho-FB7185?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" /></a>
-</p>
-
-<br />
-
-<!-- ============================== YES / NO ============================== -->
-<h2 align="center">✦ the energy i'm bringing in 2026 ✦</h2>
-
-<br />
-
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" align="left" valign="top">
-
-**`saying yes to ✅`**
-
-- shipping at 80% > waiting for 100%
-- dashboards with personality
-- hackathons (yes, even at 2am)
-- mentoring juniors and being mentored
-- weird side projects on purpose
-- coffee chats with internet strangers
-- docs so future-saadia doesn't suffer
-
-</td>
-    <td width="50%" align="left" valign="top">
-
-**`saying no to ❌`**
-
-- gatekeeping tutorials
-- "boring" enterprise dashboards
-- meetings that should've been a slack
-- PRs without a description
-- frameworks of the week (i'm picky now)
-- 4 a.m. bugs (you've had your fun)
-- things that don't spark something
-
-</td>
-  </tr>
-</table>
-
-<br />
-
-<!-- thin gradient divider -->
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt=""/></p>
-
-<!-- ============================== WALL OF WINS ============================== -->
-<h2 align="center">✦ wall of wins ✦</h2>
-
-<p align="center">
-  <sub>the little gold stars on my dev resume 🌟</sub>
-</p>
-
-<br />
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%">
-      <h3>🥈</h3>
-      <b>2nd Place</b><br/>
-      <sub>Hack Git Hackathon</sub><br/>
-      <sub><i>skil_issue</i></sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>🏅</h3>
-      <b>Top 10 Globally</b><br/>
-      <sub>MIT Hack-Nation</sub><br/>
-      <sub><i>CallPilot</i></sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>🥉</h3>
-      <b>3rd Place</b><br/>
-      <sub>Nationwide Blockchain</sub><br/>
-      <sub><i>ChaInTicket+</i></sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>🏆</h3>
-      <b>Imagine Cup</b><br/>
-      <sub>Microsoft</sub><br/>
-      <sub><i>EcoBite</i></sub>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%">
-      <h3>🧪</h3>
-      <b>QuickTalk</b><br/>
-      <sub>Najoomi · Pinecone</sub><br/>
-      <sub><i><a href="https://github.com/Saadia-Asghar/quicktalk-pinecone-memory">memory handoff</a></i></sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>🥇</h3>
-      <b>#1 cohort</b><br/>
-      <sub>Comebck Pakistan</sub><br/>
-      <sub><i>Sweet Tooth</i></sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>🤖</h3>
-      <b>memory era</b><br/>
-      <sub>Najoomi</sub><br/>
-      <sub><i>jul–sep 2026</i></sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>🎓</h3>
-      <b>research</b><br/>
-      <sub>biomedical retrieval</sub><br/>
-      <sub><i><a href="https://github.com/Saadia-Asghar/kg-rag-rmf-rag-research">KG-RAG</a></i></sub>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-<!-- thin gradient divider -->
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt=""/></p>
-
-<!-- ============================== TECH STACK ============================== -->
-<h2 align="center">✦ my tech love language ✦</h2>
-
-<p align="center">
-  <sub>the stack i've been romantically involved with 💜</sub>
-</p>
-
-<br />
-
-<p align="center"><b>languages</b></p>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,html,css,bash&theme=dark" alt="languages" />
-  </a>
-</p>
-
-<p align="center"><b>frameworks & data</b></p>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,pandas,numpy,sklearn,tensorflow&theme=dark" alt="frameworks" />
-  </a>
-</p>
-
-<p align="center"><b>cloud, db & daily drivers</b></p>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=azure,vercel,supabase,firebase,postgres,mysql,git,github,vscode,postman&theme=dark" alt="cloud" />
-  </a>
-</p>
-
-<p align="center"><b>design corner</b></p>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=figma,ai,ps&theme=dark" alt="design" />
-  </a>
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-  <img src="https://img.shields.io/badge/Affinity-2B2A26?style=for-the-badge&logo=affinity&logoColor=white" />
-</p>
-
-<br />
-
-<!-- thin gradient divider -->
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt=""/></p>
-
-<!-- ============================== GITHUB STATS ============================== -->
-<h2 align="center">✦ the github receipts ✦</h2>
-
-<p align="center">
-  <sub>numbers don't lie, but they do flex 📊</sub>
-</p>
-
-<br />
-
-<p align="center">
-  <a href="https://github.com/Saadia-Asghar">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Saadia-Asghar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=EC4899&text_color=C9D1D9&count_private=true&include_all_commits=true" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saadia-Asghar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9&langs_count=8" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Saadia-Asghar">
-    <img src="https://streak-stats.demolab.com?user=Saadia-Asghar&theme=tokyonight&hide_border=true&background=0D1117&stroke=A855F7&ring=EC4899&fire=F59E0B&currStreakLabel=A855F7" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saadia-Asghar&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A855F7&line=EC4899&point=F59E0B&area=true&area_color=A855F7" alt="activity graph" />
-</p>
-
-<!-- snake animation (renders from output branch via Platane/snk) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saadia-Asghar/Saadia-Asghar/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Saadia-Asghar/Saadia-Asghar/output/github-contribution-grid-snake.svg" />
-    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/Saadia-Asghar/Saadia-Asghar/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
-<details align="center">
-<summary><b>🏆 see github trophies</b></summary>
-
-<br />
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Saadia-Asghar&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
-</p>
+## Problems I couldn't leave alone
+
+| I saw this | So I built this |
+| :-- | :-- |
+| Booking one appointment takes call after call. | [**CallPilot**](https://github.com/Saadia-Asghar/callpilot-control), a voice agent that makes the calls and books the slot. |
+| One way of explaining never works for everyone. | [**Skill Issue**](https://skill-issue-s1oh.vercel.app/), which finds the teaching style that sticks for you. |
+| A screenshot of a ticket gets someone in for free. | [**ChainTicket**](https://github.com/Saadia-Asghar/Chain_ticket), tickets checked on a blockchain at the door. |
+| Good food gets thrown away while people nearby need it. | [**EcoBite**](https://ecobite-iota.vercel.app), which links donors with NGOs. Built for Microsoft Imagine Cup. |
+| Home bakers run a whole business out of WhatsApp chats. | **Sweet Tooth**, one desk for their orders. Ranked 1st in the Comebck Pakistan AI fellowship. |
+| Students on one campus stay in closed circles. | [**GIKI-Connect**](https://saadia-asghar.github.io/Giki-Connect/), which measures the circles and matches people across them. |
+| Hostel game nights with no games. | [**CampusKit**](https://github.com/Saadia-Asghar/Campuskit), game kits you book for the night. |
+
+<details>
+<summary><b>What's inside these builds</b></summary>
+
+- **CallPilot** talks to the other side, checks the calendar, books or reschedules, and writes a summary after each call. Python, FastAPI, React, Gemini and ElevenLabs.
+- **Skill Issue** explains a topic through different personas, quizzes you, and tracks which one you learn best from. You can also race a friend in 1v1 matches. Next.js, Supabase, Clerk and the Vercel AI SDK.
+- **ChainTicket** gives organisers QR checks at the door and dashboards for sales and attendance. TypeScript and blockchain.
+- **EcoBite** reads a food photo to estimate freshness and maps where pickups are needed. Azure, AI Vision and Maps.
+- **Sweet Tooth** came from interviewing bakers. It has flash drops, order limits, WhatsApp broadcasts and an assistant for repeat questions.
+- **GIKI-Connect** scores how closed a friend circle is, then groups students by interest. Python, chi-square tests and k-means.
 
 </details>
 
-<br />
+## Built for my university
 
-<!-- thin gradient divider -->
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt=""/></p>
+As part of the Microsoft Club GIKI dev team, I work on software for our own campus.
 
-<!-- ============================== PINNED ============================== -->
-<h2 align="center">✦ pinned & proud ✦</h2>
+- **Padel court booking, in GIKI Wallet.** Students need to know what they booked, whether they can still cancel, and where their refund is. I built the screens that show all three: bookings, cancellation with a refund breakdown, and a full transaction history.
+- **ORIC research dashboard.** Faculty research was sitting in spreadsheets. I built a dashboard for ORIC, GIKI's research office, that makes it easy to look up and see at a glance.
 
-<p align="center">
-  <sub>live card — star count updates in real-time ⭐</sub>
+## Every side of me
+
+<p>
+<a href="https://github.com/Saadia-Asghar?tab=repositories"><img src="./assets/side-app.svg" width="49%" alt="App side: an app assembling itself on a phone"></a>
+<a href="https://portfoliosaadia.vercel.app/#design"><img src="./assets/side-design.svg" width="49%" alt="Design side: a pen tool drawing a curve"></a>
+<a href="#reels-i-edited"><img src="./assets/side-editing.svg" width="49%" alt="Editing side: a video timeline playing a reel"></a>
+<a href="#what-im-researching"><img src="./assets/side-research.svg" width="49%" alt="Research side: a path lighting up through a knowledge graph"></a>
 </p>
 
-<br />
+**Apps.** I take an idea to a working product: agents, voice, web apps and the data underneath. At Najoomi I worked on [memory](https://github.com/Saadia-Asghar/quicktalk-pinecone-memory) for AI agents, so they stop forgetting who they're talking to.
 
-<p align="center">
-  <a href="https://github.com/Saadia-Asghar/Skill_issue">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Saadia-Asghar&repo=Skill_issue&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=EC4899&text_color=C9D1D9" />
-  </a>
+**Design.** Posters, brand graphics and product screens in Figma and Canva. I won 1st in product design at Vyrothon and spent eight months as a design associate at PreMed.PK.
+
+**Editing with AI.** I make reels with AI characters, scenes and campus humour. They've brought 200K views on [my Instagram](https://www.instagram.com/saadiaasghar_). I also lead marketing for [Microsoft Club GIKI](https://www.instagram.com/microsoftclubgiki/), whose page has reached 119K views.
+
+**Research.** I'm testing whether [knowledge graphs](#what-im-researching) can stop AI from inventing links in medical answers.
+
+<p>
+<a href="https://www.figma.com/design/E9IKt31asTEeVyKS595YX3/Vyro?node-id=4-17"><img width="24%" src="./assets/design-vyrothon.jpg" alt="Vyrothon prototype"></a>
+<a href="https://www.figma.com/design/yw4reHaM5S3p0WADMxoo2X/Call-Pilot?node-id=11-2"><img width="24%" src="./assets/design-callpilot.jpg" alt="CallPilot login screen"></a>
+<a href="https://canva.link/2gr7145jlbx0ttr"><img width="24%" src="./assets/design-premed-edu-1.jpg" alt="PreMed.PK lesson cover"></a>
+<a href="https://canva.link/e92p1vc5liwinkp"><img width="24%" src="./assets/design-acm-wic.jpg" alt="ACM Women in Computing event poster"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Saadia-Asghar/callpilot-control">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Saadia-Asghar&repo=callpilot-control&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=EC4899&text_color=C9D1D9" />
-  </a>
-  <a href="https://github.com/Saadia-Asghar/Ecobite_">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Saadia-Asghar&repo=Ecobite_&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=EC4899&text_color=C9D1D9" />
-  </a>
+## Reels I edited
+
+I cut these for Microsoft Club GIKI at the GIKI Alumni Reunion, December 2026. Tap one to watch it.
+
+<p>
+<a href="https://www.instagram.com/microsoftclubgiki/reel/DhXM19nB3AL/"><img src="./assets/reel-grades.svg" width="32%" alt="Too worried about grades? Alumni advice from the paklaunch founder. 9.6K views."></a>
+<a href="https://www.instagram.com/microsoftclubgiki/reel/DhSeq3uBZOK/"><img src="./assets/reel-career.svg" width="32%" alt="Build, certify, keep learning. Career advice from a VP at 10Pearls. 8.9K views."></a>
+<a href="https://www.instagram.com/microsoftclubgiki/reel/Dhc9WAGB65V/"><img src="./assets/reel-network.svg" width="32%" alt="5 or 6 jobs, zero job applications. Networking advice from an ex-IBM alum. 3.7K views."></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Saadia-Asghar/Chain_ticket">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Saadia-Asghar&repo=Chain_ticket&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=EC4899&text_color=C9D1D9" />
-  </a>
-  <a href="https://github.com/Saadia-Asghar/kg-rag-rmf-rag-research">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Saadia-Asghar&repo=kg-rag-rmf-rag-research&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=EC4899&text_color=C9D1D9" />
-  </a>
-</p>
+<p><a href="https://www.instagram.com/microsoftclubgiki/reels/"><img src="./assets/btn-club.svg" height="48" alt="Microsoft Club GIKI"></a></p>
 
-<br />
+## What I'm researching
 
-<!-- ============================== FEATURED PROJECTS ============================== -->
-<h2 align="center">✦ projects i'm low-key proud of ✦</h2>
+**The problem:** ask AI a medical question that takes several steps, and it can invent the link in the middle. That's dangerous when the link is between a disease and a drug.
 
-<p align="center">
-  <sub>the receipts, but make it portfolio 💅</sub>
-</p>
+**What I'm testing:** whether a knowledge graph, a map of facts and how they connect, helps AI find the right link. I compare plain text matching with two ways of searching the graph, and repeat every test five times.
 
-<br />
+**What I've found so far:** in my first small pilot, plain text matching put more right answers in its top five than either graph method. So the next step is a full test on a much larger biomedical graph.
 
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/Saadia-Asghar/Skill_issue">skil_issue 🕹️</a></h3>
-      <p align="center"><em>the cognitive arena — leetcode of learning</em><br/>
-        <img src="https://img.shields.io/badge/Hack%20Git%20Hackathon-2nd%20Place%20%F0%9F%A5%88-C0C0C0?style=flat-square&logo=github&logoColor=white" />
-      </p>
-      <p>
-        an arcade-style study platform that figures out which learning style actually sticks for you.
-        <br/><br/>
-        ✦ <b>influencer personas</b> turn dry text into viral-style explanations<br/>
-        ✦ <b>1v1 blitz</b> + global dean's list elo leaderboard<br/>
-        ✦ <b>Next.js 15 + Supabase + Clerk + Vercel AI SDK</b>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">CallPilot 🤖</h3>
-      <p align="center"><em>AI assistant platform</em><br/>
-        <img src="https://img.shields.io/badge/MIT%20Hack--Nation-Top%2010%20Globally%20%F0%9F%8F%85-A855F7?style=flat-square" />
-      </p>
-      <p>
-        an ai that actually <i>does</i> the boring stuff so you don't have to.
-        <br/><br/>
-        ✦ designed the full product workflow from problem → prototype<br/>
-        ✦ architected an <b>AI-driven automation engine</b><br/>
-        ✦ ranked <b>top 10 globally</b> at mit hack-nation
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">EcoBite 🌱</h3>
-      <p align="center"><em>food waste management platform</em><br/>
-        <img src="https://img.shields.io/badge/Microsoft-Imagine%20Cup-EC4899?style=flat-square&logo=microsoft&logoColor=white" />
-      </p>
-      <p>
-        rescuing food before it hits the bin — at scale.
-        <br/><br/>
-        ✦ donation flow for <b>5 distinct user roles</b><br/>
-        ✦ NGO & recycler dashboards on <b>Azure AD B2C</b><br/>
-        ✦ moving <b>500+ meals / week</b>, +30% donations
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">ChaInTicket+ 🎟️</h3>
-      <p align="center"><em>blockchain ticketing system</em><br/>
-        <img src="https://img.shields.io/badge/Nationwide%20Hackathon-3rd%20Place%20%F0%9F%A5%89-F59E0B?style=flat-square" />
-      </p>
-      <p>
-        fake tickets? not in this economy.
-        <br/><br/>
-        ✦ on-chain QR verification (zero fraud)<br/>
-        ✦ organizer dashboards for <b>1000+ attendees</b><br/>
-        ✦ fully automated QR validation pipeline
-      </p>
-    </td>
-  </tr>
-</table>
+[Read the research](https://github.com/Saadia-Asghar/kg-rag-rmf-rag-research) &nbsp;|&nbsp; [Research with me](mailto:saadianigah@gmail.com?subject=Research%20collaboration)
 
-<br />
+I also studied how closed student friend circles are on my campus, in [GIKI-Connect](https://saadia-asghar.github.io/Giki-Connect/), and helped students find research opportunities as education officer at UROG GIKI.
 
-<details align="center">
-<summary><b>🎁 there's more — click for the b-sides</b></summary>
+## Brands I represent
 
-<br />
+<p><img src="./assets/ambassador.svg" width="100%" alt="Ambassador for Canva, Replit, atomcamp and HeyOz"></p>
 
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">MoodMaze 🎬</h3>
-      <p align="center"><em>mood-based movie recommender</em><br/>
-        <img src="https://img.shields.io/badge/TMDB-API-01B4E4?style=flat-square&logo=themoviedatabase&logoColor=white" />
-      </p>
-      <p>
-        for when you've scrolled netflix for 40 minutes and given up.
-        <br/><br/>
-        ✦ rule-based recommendation algorithm<br/>
-        ✦ integrated <b>TMDB API</b><br/>
-        ✦ Firebase Auth + Firestore backend
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">EffortScope 📊</h3>
-      <p align="center"><em>team contribution tracker</em></p>
-      <p>
-        a productivity tool that shows who's actually carrying the group project.
-        <br/><br/>
-        ✦ real-time contribution tracking<br/>
-        ✦ role-based team management<br/>
-        ✦ clean analytics for collab tech teams
-      </p>
-    </td>
-  </tr>
-</table>
+- **Canva:** I lead the campus community and teach design workshops, including one for the atomcamp team.
+- **Replit:** I helped run HackSummer in Islamabad, from outreach and mentors to judges, with about 100 builders in the room.
+- **atomcamp:** I bring AI, data and automation opportunities to campus.
+- **HeyOz:** I represent the product to students and builders.
 
-</details>
+Before these, I was an ambassador for Devsinc and WomenTech Network.
 
-<br />
+## Where I've done it
 
-<!-- thin gradient divider -->
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt=""/></p>
+| Where | What I did |
+| :-- | :-- |
+| **Najoomi**, AI intern | Built memory and retrieval for chat agents, and tested models on real conversations. |
+| **Comebck Pakistan**, AI fellow | Ranked 1st of 60 fellows, chosen from more than 1,000 applicants. |
+| **PreMed.PK**, design associate | Made lesson and campaign graphics, and the templates that kept the brand consistent. |
+| **Microsoft Club GIKI**, head of marketing | Run campaigns, edit reels, and build campus software with the dev team. |
+| **UROG GIKI**, director of marketing | Lead marketing for the student research council, after a term as its education officer. |
+| **Discuss**, founder | Started a community that keeps builders together after a hackathon ends. |
 
-<!-- ============================== NOW PLAYING ============================== -->
-<h2 align="center">✦ currently on repeat ✦</h2>
+**My tools:** Python, SQL, JavaScript, TypeScript, React, Next.js, Supabase, AWS, Azure, AI agents, RAG, MCP, n8n, Figma and Canva.
 
-<p align="center">
-  <a href="https://open.spotify.com/user/saadia">
-    <img src="https://spotify-github-profile.kittinan.com/api/view?uid=saadia&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=false&bar_color=A855F7&bar_color_cover=true" alt="now playing on spotify" />
-  </a>
-</p>
+## Got a problem worth solving?
 
-<p align="center">
-  <sub>🎧 the soundtrack to my late-night commits</sub>
-</p>
+- **Jobs:** AI and product roles, remote anywhere or on-site in Pakistan or abroad.
+- **Research:** AI, retrieval and knowledge graphs. Collaborators and supervisors welcome.
+- **Creative projects:** AI video, reels, posters, branding, or something nobody has a name for yet.
+- **Products:** bring me the problem and we'll build the thing.
+- **Open source:** I have five merged pull requests in [CreativeWorkshop for Agents](https://github.com/Saadia-Asghar/CreativeWorkshop-for-Agents), and I'm up for more.
 
-<br />
+**Just shoot me a message.**
 
-<details align="center">
-<summary><b>🎓 certified glow-ups (click to expand)</b></summary>
-
-<br />
-
-<p align="center">
-  <img src="https://img.shields.io/badge/DataCamp-Python%20%2B%20SQL%20%2B%20Stats-03EF62?style=for-the-badge&logo=datacamp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Coursera-Databases%20%26%20SQL-0056D2?style=for-the-badge&logo=coursera&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft-GitHub%20Foundations-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kaggle-AI%20Agents%20Intensive-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-  <img src="https://img.shields.io/badge/DigiSkills-Graphic%20Design-FF6F61?style=for-the-badge" />
-</p>
-
-</details>
-
-<br />
-
-<!-- thin gradient divider -->
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt=""/></p>
-
-<!-- ============================== BIG CONNECT CTA ============================== -->
-<h2 align="center">✦ let's actually be friends ✦</h2>
-
-<p align="center">
-  <b>okay you made it this far — you're basically my bestie now 💖</b><br/>
-  here's where to find me. i promise i reply (eventually):
-</p>
-
-<br />
-
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://www.linkedin.com/in/saadia-asghar" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-let's%20network%20%E2%9C%A8-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000" height="44" />
-      </a>
-      <br/><br/>
-      <sub>💼 <b>linkedin</b><br/>collabs, opps,<br/>referrals, recs</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://www.instagram.com/saadiaasghar_" target="_blank">
-        <img src="https://img.shields.io/badge/Instagram-%40saadiaasghar_%20%F0%9F%93%B7-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=000000" height="44" />
-      </a>
-      <br/><br/>
-      <sub>📷 <b>@saadiaasghar_</b><br/>hackathon BTS,<br/>life updates, memes</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="mailto:saadianigah@gmail.com">
-        <img src="https://img.shields.io/badge/Email-drop%20a%20line%20%F0%9F%92%8C-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" height="44" />
-      </a>
-      <br/><br/>
-      <sub>📧 <b>email</b><br/>the serious<br/>business stuff</sub>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-<p align="center">
-  <a href="https://github.com/Saadia-Asghar">
-    <img src="https://img.shields.io/badge/GitHub-Saadia--Asghar-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=A855F7" />
-  </a>
-  <a href="https://portfoliosaadia.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/live-portfoliosaadia.vercel.app-A855F7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000" />
-  </a>
-
-  <a href="https://open.spotify.com/user/saadia" target="_blank">
-    <img src="https://img.shields.io/badge/Spotify-vibing-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=000000" />
-  </a>
-</p>
-
-<br />
-
-<!-- ============================== GUESTBOOK ============================== -->
-<div align="center">
-
-```js
-// ✦ guestbook.js
-// you scrolled all the way down. that's a commitment 💜
-// if anything here made you smile, learn, or think...
-// drop a ⭐ on a repo so future-saadia knows you were here.
-
-const visitor = {
-  name: "you",
-  mood: "inspired, hopefully",
-  next_move: () => console.log("starring a repo + saying hi 👋")
-}
-
-visitor.next_move() // → 👋 thank you for visiting
-```
-
-</div>
-
-<br />
-
-<!-- ============================== FORK CTA ============================== -->
-<p align="center">
-  <a href="https://github.com/Saadia-Asghar/Saadia-Asghar/fork">
-    <img src="https://img.shields.io/badge/%F0%9F%8D%B4%20like%20this%20readme%3F-fork%20it-A855F7?style=for-the-badge&labelColor=000000" />
-  </a>
-  <sub><br/><i>made it from scratch — steal the vibe, not the wins 😉</i></sub>
-</p>
-
-<br />
-
-<!-- ============================== QUOTE ============================== -->
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="random dev quote" />
-</p>
-
-<!-- ============================== FOOTER ============================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=140&section=footer" alt="footer wave" />
-
-<p align="center">
-  <sub>⭐ always down to collab on AI, data, and impactful tech &nbsp;•&nbsp; made with chai + late nights ✦<br/>
-  <i>thanks for stopping by, you absolute legend</i> 💜</sub>
+<p>
+<a href="https://www.linkedin.com/in/saadia-asghar"><img src="./assets/btn-linkedin.svg" height="48" alt="LinkedIn"></a>
+<a href="mailto:saadianigah@gmail.com"><img src="./assets/btn-email.svg" height="48" alt="Email me"></a>
+<a href="https://portfoliosaadia.vercel.app/"><img src="./assets/btn-portfolio.svg" height="48" alt="Portfolio"></a>
+<a href="https://www.instagram.com/saadiaasghar_"><img src="./assets/btn-instagram.svg" height="48" alt="Instagram"></a>
+<a href="#reels-i-edited"><img src="./assets/btn-reels.svg" height="48" alt="Reels I edited"></a>
 </p>
