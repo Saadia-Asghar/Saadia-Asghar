@@ -19,6 +19,8 @@ I build apps, design them, edit the videos that get them seen, and research the 
 
 <p><img src="./assets/wins.svg" width="100%" alt="1st at AWSome Build with Awaaz Order. 1st in product design at Vyrothon. Top 10 at MIT Hack-Nation with CallPilot. 2nd at Hack@GIKI with Skill Issue. 3rd at BASE Web3 with ChainTicket."></p>
 
+[![ImagineArt Top 3 Legend](https://oss.imagine.art/badge/Saadia-Asghar.svg)](https://oss.imagine.art/cert/IA-2026-T50-F3ECC7D9)
+
 ## Newest win: Awaaz Order
 
 <a href="https://github.com/Saadia-Asghar/awaazorder"><img src="./assets/awaaz-order.svg" width="100%" alt="An Urdu voice note asking for two cartons of chai and five kilos of ghee turns into an order, which the shop owner approves."></a>
@@ -151,7 +153,7 @@ Before these, I was an ambassador for Devsinc and WomenTech Network.
 - **Research:** AI, retrieval and knowledge graphs. Collaborators and supervisors welcome.
 - **Creative projects:** AI video, reels, posters, branding, or something nobody has a name for yet.
 - **Products:** bring me the problem and we'll build the thing.
-- **Open source:** I have five merged pull requests in [CreativeWorkshop for Agents](https://github.com/Saadia-Asghar/CreativeWorkshop-for-Agents), and I'm up for more.
+- **Open source:** I ranked [#3 at ImagineArt Open Source](https://oss.imagine.art/cert/IA-2026-T50-F3ECC7D9) with 21 merged pull requests, and I'm up for more.
 
 **Just shoot me a message.**
 
