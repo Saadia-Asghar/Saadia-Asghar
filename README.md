@@ -17,7 +17,7 @@ I build apps, design them, edit the videos that get them seen, and research the 
 <a href="#reels-i-edited"><img src="./assets/btn-reels.svg" height="48" alt="Reels I edited"></a>
 </p>
 
-<p><img src="./assets/wins.svg" width="100%" alt="1st at AWSome Build with Awaaz Order. 1st in product design at Vyrothon. Top 10 at MIT Hack-Nation with CallPilot. 2nd at Hack@GIKI with Skill Issue. 3rd at BASE Web3 with ChainTicket."></p>
+<p><img src="./assets/wins.svg" width="100%" alt="1st at AWSome Build with Awaaz Order. 1st in product design at Vyrothon. 1st in the Comebck Pakistan AI fellowship. Top 10 at MIT Hack-Nation with CallPilot. 2nd at Hack@GIKI with Skill Issue. 3rd at BASE Web3 with ChainTicket."></p>
 
 [![ImagineArt Top 3 Legend](https://oss.imagine.art/badge/Saadia-Asghar.svg)](https://oss.imagine.art/cert/IA-2026-T50-F3ECC7D9)
 
