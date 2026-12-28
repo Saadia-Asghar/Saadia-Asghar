@@ -17,7 +17,7 @@ I build apps, design them, edit the videos that get them seen, and research the 
 <a href="#reels-i-edited"><img src="./assets/btn-reels.svg" height="48" alt="Reels I edited"></a>
 </p>
 
-<p><img src="./assets/wins.svg" width="100%" alt="1st at AWSome Build with Awaaz Order. 1st in product design at Vyrothon. 1st in the Comebck Pakistan AI fellowship. Top 10 at MIT Hack-Nation with CallPilot. 2nd at Hack@GIKI with Skill Issue. 3rd at BASE Web3 with ChainTicket."></p>
+<p><img src="./assets/wins.svg" width="100%" alt="1st at AWSome Build with Awaaz Order. 1st in product design at Vyrothon. Top 10 at MIT Hack-Nation with CallPilot. 2nd at Hack@GIKI with Skill Issue. 3rd at BASE Web3 with ChainTicket. Comebck Pakistan product building cohort."></p>
 
 [![ImagineArt Top 3 Legend](https://oss.imagine.art/badge/Saadia-Asghar.svg)](https://oss.imagine.art/cert/IA-2026-T50-F3ECC7D9)
 
@@ -52,7 +52,7 @@ It also drafts reorder and unpaid balance reminders. The owner approves each one
 | One way of explaining never works for everyone. | [**Skill Issue**](https://skill-issue-s1oh.vercel.app/), which finds the teaching style that sticks for you. |
 | A screenshot of a ticket gets someone in for free. | [**ChainTicket**](https://github.com/Saadia-Asghar/Chain_ticket), tickets checked on a blockchain at the door. |
 | Good food gets thrown away while people nearby need it. | [**EcoBite**](https://ecobite-iota.vercel.app), which links donors with NGOs. Built for Microsoft Imagine Cup. |
-| Home bakers run a whole business out of WhatsApp chats. | **Sweet Tooth**, one desk for their orders. Ranked 1st in the Comebck Pakistan AI fellowship. |
+| Home bakers run a whole business out of WhatsApp chats. | **Sweet Tooth**, one desk for their orders. Built in the Comebck Pakistan product building cohort. |
 | Students on one campus stay in closed circles. | [**GIKI-Connect**](https://saadia-asghar.github.io/Giki-Connect/), which measures the circles and matches people across them. |
 | Hostel game nights with no games. | [**CampusKit**](https://github.com/Saadia-Asghar/Campuskit), game kits you book for the night. |
 
@@ -139,7 +139,7 @@ Before these, I was an ambassador for Devsinc and WomenTech Network.
 | Where | What I did |
 | :-- | :-- |
 | **Najoomi**, AI intern | Built memory and retrieval for chat agents, and tested models on real conversations. |
-| **Comebck Pakistan**, AI fellow | Ranked 1st of 60 fellows, chosen from more than 1,000 applicants. |
+| **Comebck Pakistan**, product building cohort | One of 60 builders chosen from more than 1,000 applicants. Built Sweet Tooth for home bakers. |
 | **PreMed.PK**, design associate | Made lesson and campaign graphics, and the templates that kept the brand consistent. |
 | **Microsoft Club GIKI**, head of marketing | Run campaigns, edit reels, and build campus software with the dev team. |
 | **UROG GIKI**, director of marketing | Lead marketing for the student research council, after a term as its education officer. |
